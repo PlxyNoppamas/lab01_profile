@@ -22,12 +22,12 @@ Likes เป็น 3 อยู่ `r` และ `R` ทำอะไรกับ�
 
 | ประเภท | input หรือการกระทำ | ผลที่คาดหวัง | ผลจริง |
 |---|---|---|---|
-| Normal | เปิดแอป | title มีรหัส ไอคอน ชื่อ “Likes: 0” |  |
-| Normal | กด Like หนึ่งครั้ง | “Likes: 1” |  |
-| Boundary | กด Like เร็ว ๆ 20 ครั้ง | “Likes: 20” ไม่มี error |  |
-| Boundary | หมุนจอเป็นแนวนอน | ยังอยู่กลางจอ ไม่ overflow |  |
-| Reload | กด 3 ครั้ง แล้ว r แล้ว R | หลัง r ได้ 3 · หลัง R ได้ 0 |  |
-| Failure | ปิด emulator แล้ว `flutter run` | “No supported devices connected.” |  |
+| Normal | เปิดแอป | title มีรหัส ไอคอน ชื่อ “Likes: 0” | ขึ้น "Lab L1 · 67113084" มีไอคอนคน ชื่อ และ "Likes: 0" อยู่กลางจอ |
+| Normal | กด Like หนึ่งครั้ง | “Likes: 1” | ตัวเลขเปลี่ยนจาก 0 เป็น 1 ทันที |
+| Boundary | กด Like เร็ว ๆ 20 ครั้ง | “Likes: 20” ไม่มี error | ขึ้น "Likes: 20" ไม่มี error ใน terminal |
+| Boundary | หมุนจอเป็นแนวนอน | ยังอยู่กลางจอ ไม่ overflow | ย่อหน้าต่าง Chrome ให้กว้างกว่าสูง เนื้อหายังอยู่กลางจอ ไม่มีแถบเหลือง-ดำ overflow |
+| Reload | กด 3 ครั้ง แล้ว r แล้ว R | หลัง r ได้ 3 · หลัง R ได้ 0 | หลังกด r title เปลี่ยนเป็นข้อความใหม่ แต่ Likes ยังเป็น 3 หลังกด R Likes กลับเป็น 0 |
+| Failure | ปิด emulator แล้ว `flutter run` | “No supported devices connected.” | ขึ้นข้อความ "No supported devices connected." |
 
 ## การใช้ AI
 (ใช้ AI ไหม ตัวไหน ใช้ทำอะไร · ไม่ใช้ เขียนว่า “ไม่ใช้”)
